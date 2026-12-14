@@ -11,7 +11,7 @@ The analysis was carried out to identify the products and locations contributing
 - **Dataset:** Meridian Retail Sales Dataset
 - **Coverage:** January – October 2026
 - **Data Preparation:** Cleaning, checking and organising the sales records.
-- **Tools Used:** Microsoft Excel and Power BI.
+- **Tool Used:** Microsoft Excel.
 
 ## Work Carried Out
 - Reviewed the dataset and corrected data quality issues.
@@ -19,7 +19,7 @@ The analysis was carried out to identify the products and locations contributing
 - Assessed revenue and estimated profit across product categories.
 - Compared sales performance across different locations.
 - Examined the relationship between discounts and profit margins.
-- Created an interactive Power BI dashboard to present the results.
+- Created an interactive dashboard to present the results.
 
 ## Dashboard
 ![Retail Sales Dashboard](dashboard.png)
