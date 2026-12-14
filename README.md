@@ -22,7 +22,7 @@ The analysis was carried out to identify the products and locations contributing
 - Created an interactive dashboard to present the results.
 
 ## Dashboard
-![Retail Sales Dashboard](dashboard.png)
+![Retail Sales Dashboard](dashboard.PNG)
 
 ## Major Findings
 1. Electronics contributed the most to sales, with Net Revenue of ₦3,848,625 and Estimated Gross Profit of ₦1,257,525.
